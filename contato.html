@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galo Gelato</title>
+    <link rel="stylesheet" href="contato.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="pag1">
+        <div class="barra">
+            <div class=""><a href="index.html"><img id="" src="GaloGelato-removebg-preview.png" class="logo"> </a>
+            </div>
+            <div class="menu1">
+
+                <div> <a class="inicio" href="index.html"><b>Início</b></a></div>
+                <div> <a class="quemsomos" href="quemsomos.html"><b>Quem Somos</b></a></div>
+                <div> <a class="sabores" href="sabores.html"><b>Sabores</b></a></div>
+                <div> <a class="buscar" href="buscar.html"><b>Buscar</b></a></div>
+                <div> <a class="contato" href="contato.html"><b>Contato</b></a></div>
+                <div> <a class="cadastro" href="cadastro.html"><b>Cadastro</b></a></div>
+                <div> <a class="pedidos" href="pedidos.html"><b>Pedidos</b></a></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="nossahist">
+        <div class="container">
+            <div class="hist">
+                <h2 class="titulo">Entre em Contato
+                </h2>
+                <p class="subitit">Estamos aqui para ajudar e ouvir suas sugestões
+            </div>
+        </div>
+    </section>
+
+    
+
+
+    <section class="contato-content">
+        <div class="container">
+            <div class="contato-layout">
+                <div class="contato-form">
+                    <h3>Envie sua Mensagem</h3>
+                    <form id="form-contato" onsubmit="enviarMensagem(event)">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefone">Telefone</label>
+                            <input type="tel" id="telefone" name="telefone" placeholder="(11) 99999-9999">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="assunto">Assunto *</label>
+                            <select id="assunto" name="assunto" required>
+                                <option value="">Selecione um assunto</option>
+                                <option value="duvida">Dúvida sobre produtos</option>
+                                <option value="pedido">Problema com pedido</option>
+                                <option value="sugestao">Sugestão</option>
+                                <option value="elogio">Elogio</option>
+                                <option value="reclamacao">Reclamação</option>
+                                <option value="outros">Outros</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem *</label>
+                            <textarea id="mensagem" name="mensagem" rows="6" required placeholder="Conte-nos como podemos ajudar..."></textarea>
+                        </div>
+
+                       
+
+                        <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                    </form>
+                </div>
+
+                <div class="contato-info">
+                    <h3>Informações de Contato</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h4>Endereço</h4>
+                            <p>Rua Cristina Maria de Assis, 202<br> Califórnia<br>Belo Horizonte - MG<br>CEP: 30855-440</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h4>Telefone</h4>
+                            <p>(31) 95947-0000</p>
+                            
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h4>E-mail</h4>
+                            <p>contato@galogelato.com.br</p>
+                            <p>vendas@galogelato.com.br</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">🕒</div>
+                        <div class="info-content">
+                            <h4>Horário de Funcionamento</h4>
+                            <p><strong>Segunda a Sexta:</strong> 10h às 22h</p>
+                            <p><strong>Sábados:</strong> 10h às 23h</p>
+                            <p><strong>Domingos:</strong> 14h às 22h</p>
+                        </div>
+                    </div>
+
+                    
+                </div>
+            </div>
+        </div>
+
+        <section class="BaixoMarrom">
+        
+            <div class="container">
+                <div class="baixo">
+                    <div class="baixoo">
+                        <h3>Galo Gelato</h3>
+                        <p>Gelatos artesanais que despertam os sentidos e criam memórias afetivas.</p>
+                    </div>
+                    
+                    <div class="cntt">
+                        <h4>Contato</h4>
+                        <p>📍 Rua Cristina Maria de Assis, 202- Belo Horizonte</p>
+                        <p>📞 (11)95947-0000</p>
+                        <p>✉️ galogelato@gmail.com</p>
+                    </div>
+                </div>
+                
+            </div>
+    
+    
+        </section>
+    </section>
+    
+</body>
+</html>

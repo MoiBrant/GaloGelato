@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f9f9ff;
+    font-family: "Questrial", sans-serif;
+    margin-bottom: 0%;
+}
+
+.pag1{
+    background-color: #f1e3ce;
+    
+}
+
+.barra{
+    background: #A97B5D;
+    width: 100%;
+    height: 11vh;
+    display:flex;
+   align-items: center;
+}
+.logo{
+    width: 24%;
+    margin-top: -1.5%;
+}
+
+.menu1{
+    display: flex;
+    justify-content: space-around;
+    width: 900px;
+    align-items: center;
+    padding-left: 8%;
+ 
+
+}
+.inicio{
+    text-decoration: none;
+    color: #F3E5D0;
+
+
+    
+
+}
+
+.inicio:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+    
+}
+
+
+.quemsomos{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+.quemsomos:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+
+.sabores{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+
+.sabores:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+.buscar{
+    
+    border-bottom: 2px solid rgb(209 160 113);
+    color: rgb(209 160 113);
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+.buscar:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+
+.contato{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+.contato:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+
+.cadastro{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+.cadastro:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+
+.pedidos{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+.pedidos:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}   
+
+/* Buscar */
+
+.nossahist {
+    background: linear-gradient(135deg, #D4A373 0%, #A97B5D 100%);
+    padding: 6rem 0;
+    text-align: center;
+    
+    
+}
+
+.titulo{
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: #A97B5D;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+.subitit{
+    font-size: 1.2rem;
+    color: #4A3F35;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+    font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+
+
+.busca {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    background-color: #F3E5D0;
+    height: 50vh;
+}
+
+.buscaa {
+    max-width: 800px;
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
+}
+
+.form {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.input {
+    flex: 1;
+    padding-top: 16px;
+    padding-right: 16px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    border: 2px solid #D4A373;
+    border-radius: 25px;
+    font-size: 16px;
+    outline: none;
+}
+
+.input:focus {
+    border-color: #A97B5D;
+}
+
+.buscabtn {
+    background-color: #A97B5D;
+    color: #F3E5D0;
+    border: none;
+    padding-top: 16px;
+    padding-right: 32px;
+    padding-bottom: 16px;
+    padding-left: 32px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.buscabtn:hover {
+    background-color: #8B6A4D;
+}
+
+.filtrar h3 {
+    font-family: 'Pacifico', cursive;
+    font-size: 24px;
+    color: #A97B5D;
+    margin-bottom: 16px;
+}
+
+.filtros {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.filtrotag {
+    background-color: #D4A373;
+    color: #4A3F35;
+    border: none;
+    padding-top: 8px;
+    padding-right: 16px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.filtrotag:hover {
+    background-color: #A97B5D;
+    color: #F3E5D0;
+}
+
+/* Parte de Baixo Marrom */
+
+.BaixoMarrom {
+    background-color: #A97B5D;
+    color: #F3E5D0;
+    padding-top: 48px;
+    padding-bottom: 16px;
+ 
+
+}
+
+
+.baixo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 32px;
+    margin-bottom: 32px;
+}
+
+.baixoo h3 {
+    font-family: 'Pacifico', cursive;
+    font-size: 24px;
+    margin-bottom: 16px;
+    
+}
+
+.baixo{
+    margin-left: 5%;
+}
+
+.cntt h4 {
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+

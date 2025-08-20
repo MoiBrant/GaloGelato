@@ -1,0 +1,287 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f9f9ff;
+    font-family: "Questrial", sans-serif;
+    margin-bottom: 0%;
+}
+
+.pag1{
+    background-color: #f1e3ce;
+    height: 126vh;
+}
+
+.barra{
+    background: #A97B5D;
+    width: 100%;
+    height: 11vh;
+    display:flex;
+   align-items: center;
+}
+.logo{
+    width: 24%;
+    margin-top: -1.5%;
+}
+
+.menu1{
+    display: flex;
+    justify-content: space-around;
+    width: 900px;
+    align-items: center;
+    padding-left: 8%;
+ 
+
+}
+.inicio{
+    text-decoration: none;
+    color: #F3E5D0;
+
+
+    
+
+}
+
+.inicio:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+    
+}
+
+
+.quemsomos{
+    border-bottom: 2px solid rgb(209 160 113);
+    color: rgb(209 160 113);
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+.quemsomos:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+
+.sabores{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+
+.sabores:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+.buscar{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+.buscar:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+
+.contato{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+.contato:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+
+.cadastro{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+.cadastro:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+
+.pedidos{
+    text-decoration: none;
+    color: #F3E5D0;
+}
+.pedidos:hover{
+    color: rgb(209 160 113);
+    transition: 0.2s;
+    border-bottom: 2px solid rgb(209 160 113);
+    padding-bottom: 5px; 
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .pag1 {
+        height: auto;
+    }
+
+    
+    .barra {
+        height: auto; 
+        flex-direction: column; 
+        padding: 15px 0;
+    }
+
+    .logo {
+        width: 150px; 
+        margin: 0;
+    }
+
+    .menu1 {
+        flex-direction: column; 
+        align-items: center;
+        width: 100%;
+        margin-top: 15px;
+        gap: 20px;
+    }
+
+    .quemsomos, .inicio:hover, .sabores:hover, .buscar:hover, .contato:hover, .cadastro:hover, .pedidos:hover {
+        border-bottom: none; 
+        padding-bottom: 0;
+    }
+    
+   
+    .nossahist {
+        padding: 3rem 1rem; 
+    }
+
+    .titulo {
+        font-size: 2.5rem; 
+    }
+    
+    .texto h2 {
+        font-size: 2rem; 
+    }
+
+
+    .baixo {
+        grid-template-columns: 1fr;
+        text-align: center;
+        margin-left: 0;
+        padding: 0 1rem;
+    }
+}
+/* Quem somos */
+
+.nossahist {
+    background: linear-gradient(135deg, #D4A373 0%, #A97B5D 100%);
+    padding: 6rem 0;
+    text-align: center;
+    
+    
+}
+
+.titulo{
+    font-family: 'Pacifico', cursive;
+    font-size: 3rem;
+    color: #A97B5D;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+
+}
+.subitit{
+    font-size: 1.2rem;
+    color: #4A3F35;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+    font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+
+
+.Paixao {
+    padding: 4rem 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.texto h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5rem;
+    color: #4A3F35;
+    margin-bottom: 2rem;
+    margin-left: 25%;
+}
+
+.texto p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    text-align: justify;
+    margin-left: 25%;
+    font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.paixaoimg img {
+    width: 70%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin-left: 20%;
+}
+
+/* Parte de Baixo Marrom */
+
+.BaixoMarrom {
+    background-color: #A97B5D;
+    color: #F3E5D0;
+    padding-top: 48px;
+    padding-bottom: 16px;
+ 
+
+}
+
+
+.baixo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 32px;
+    margin-bottom: 32px;
+}
+
+.baixoo h3 {
+    font-family: 'Pacifico', cursive;
+    font-size: 24px;
+    margin-bottom: 16px;
+    
+}
+
+.baixo{
+    margin-left: 5%;
+}
+
+.cntt h4 {
+    font-weight: 600;
+    margin-bottom: 16px;
+}
